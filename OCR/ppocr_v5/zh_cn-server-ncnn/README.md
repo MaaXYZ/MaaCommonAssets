@@ -1,11 +1,7 @@
 # PP-OCRv5 zh_cn-server（NCNN）
 
-本目录用于存放 [PP-OCRv5 zh_cn-server](../zh_cn-server/) 的 NCNN 版本。使用 pnnx 20260112 从 ONNX 转换，以配合 MaaDeps 锁定的 NCNN 20260113，权重采用 FP32，支持动态输入宽度。
+本目录暂不提供 [PP-OCRv5 zh_cn-server](../zh_cn-server/) 的 NCNN 模型。
 
-| 用途 | 文件 |
-| --- | --- |
-| 文本检测 | `det.ncnn.param`、`det.ncnn.bin` |
-| 文本识别 | `rec.ncnn.param`、`rec.ncnn.bin` |
-| 识别字典 | `keys.txt` |
+经实测，`PP-OCRv5_server` 转换为 NCNN 后存在严重的性能下降与内存膨胀现象，因此已移除对应模型文件，不建议作为 NCNN 后端模型使用。
 
-字典复制自 [zh_cn-server/keys.txt](../zh_cn-server/keys.txt)。更新识别模型时，需核对字典内容和字符顺序。
+如需使用 `zh_cn-server`，请直接使用 ONNX 版本（[zh_cn-server](../zh_cn-server/)）；如需使用 NCNN 后端，请选用移动版 [zh_cn-ncnn](../zh_cn-ncnn/) 或其他已提供的 NCNN 模型。
